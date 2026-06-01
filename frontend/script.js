@@ -1,4 +1,4 @@
-const API = "http://localhost:3000";
+const API = "https://dronemed-solu-es.onrender.com";
 
 let mapa;
 let pontos = [];
