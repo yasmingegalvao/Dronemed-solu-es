@@ -2,25 +2,25 @@
   {
     "nome": "Hospital João Paulo II",
     "tipo": "Hospital",
-    "lat": -8.7612,
-    "lng": -63.891
+    "lat": -8.78958,
+    "lng": -63.89575
   },
   {
     "nome": "Hospital de Base",
     "tipo": "Hospital",
-    "lat": -8.7548,
-    "lng": -63.9007
+    "lat": -8.77490,
+    "lng": -63.88780
   },
   {
     "nome": "UPA Leste",
     "tipo": "UPA",
-    "lat": -8.7425,
-    "lng": -63.872
+    "lat": -8.78155,
+    "lng": -63.80609
   },
   {
-    "nome": "UBS Belmont",
+    "nome": "USF Ronaldo Aragão",
     "tipo": "Ribeirinha",
-    "lat": -8.53,
-    "lng": -63.78
+    "lat": -8.72963,
+    "lng": -63.91662
   }
 ]
