@@ -1,0 +1,12 @@
+[
+  {
+    "usuario": "admin",
+    "senha": "1234",
+    "perfil": "Central de Operações"
+  },
+  {
+    "usuario": "hospital",
+    "senha": "1234",
+    "perfil": "Unidade de Saúde"
+  }
+]

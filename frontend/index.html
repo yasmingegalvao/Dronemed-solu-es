@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DroneMed Solutions</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="background"></div>
+
+  <section id="loginScreen" class="login-screen">
+    <div class="login-card">
+      <h1>🚁 DroneMed</h1>
+      <p>Acesso restrito para unidades autorizadas</p>
+
+      <input type="text" id="usuario" placeholder="Usuário">
+      <input type="password" id="senha" placeholder="Senha">
+
+      <button onclick="fazerLogin()">Entrar no Sistema</button>
+
+      <small>Teste: admin / 1234 ou hospital / 1234</small>
+    </div>
+  </section>
+
+  <section id="appScreen" class="app-screen">
+    <header>
+      <div class="logo">🚁 DroneMed</div>
+      <div class="subtitle">Sistema Inteligente de Logística Médica Emergencial</div>
+      <button class="logout" onclick="sair()">Sair</button>
+    </header>
+
+    <section class="dashboard">
+      <div class="card">
+        <span class="title">Unidades</span>
+        <span class="value" id="totalHospitais">0</span>
+      </div>
+
+      <div class="card">
+        <span class="title">Usuário</span>
+        <span class="value online" id="usuarioLogado">---</span>
+      </div>
+
+      <div class="card">
+        <span class="title">Distância</span>
+        <span class="value" id="distancia">0 km</span>
+      </div>
+
+      <div class="card">
+        <span class="title">Tempo</span>
+        <span class="value" id="tempo">0 min</span>
+      </div>
+    </section>
+
+    <section class="main-grid">
+      <div class="sidebar">
+        <div class="panel">
+          <h2>Nova Missão</h2>
+
+          <label>Origem</label>
+          <select id="origem"></select>
+
+          <label>Destino</label>
+          <select id="destino"></select>
+
+          <label>Carga</label>
+          <select id="carga">
+            <option>Bolsa de sangue</option>
+            <option>Vacina</option>
+            <option>Insulina</option>
+            <option>Soro antiofídico</option>
+            <option>Medicamento emergencial</option>
+            <option>Amostra laboratorial</option>
+          </select>
+
+          <button onclick="iniciarMissao()" id="btnMissao">Iniciar Missão</button>
+        </div>
+
+        <div class="panel">
+          <h2>Cadastrar Unidade</h2>
+
+          <input id="nomeUnidade" placeholder="Nome da unidade">
+
+          <select id="tipoUnidade">
+            <option>Hospital</option>
+            <option>UPA</option>
+            <option>UBS</option>
+            <option>Ribeirinha</option>
+          </select>
+
+          <input type="number" step="0.000001" id="lat" placeholder="Latitude">
+          <input type="number" step="0.000001" id="lng" placeholder="Longitude">
+
+          <button onclick="cadastrarUnidade()">Cadastrar Unidade</button>
+        </div>
+
+        <div class="panel">
+          <h2>Status da Missão</h2>
+          <p id="statusDrone">Aguardando missão...</p>
+
+          <div class="progress">
+            <div id="barra"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <div id="map"></div>
+      </div>
+    </section>
+  </section>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

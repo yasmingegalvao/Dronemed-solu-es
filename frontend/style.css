@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #050b16;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.background {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at top right, rgba(59,130,246,.25), transparent 30%),
+    radial-gradient(circle at bottom left, rgba(14,165,233,.15), transparent 30%);
+  z-index: -1;
+}
+
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 380px;
+  background: rgba(15,23,42,.9);
+  border: 1px solid rgba(96,165,250,.2);
+  border-radius: 24px;
+  padding: 32px;
+  text-align: center;
+  box-shadow: 0 0 35px rgba(59,130,246,.2);
+}
+
+.login-card h1,
+.logo {
+  font-family: 'Orbitron', sans-serif;
+  color: #60a5fa;
+}
+
+.login-card h1 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.login-card p,
+.login-card small,
+.subtitle,
+label,
+#statusDrone {
+  color: #94a3b8;
+}
+
+.login-card input,
+.panel input,
+.panel select {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: #1e293b;
+  color: white;
+  outline: none;
+}
+
+.login-card small {
+  display: block;
+  margin-top: 15px;
+}
+
+.app-screen {
+  display: none;
+}
+
+header {
+  position: relative;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+.logo {
+  font-size: 2.8rem;
+}
+
+.subtitle {
+  margin-top: 8px;
+}
+
+.logout {
+  position: absolute;
+  top: 25px;
+  right: 40px;
+  width: auto;
+  padding: 12px 18px;
+  background: #ef4444;
+}
+
+.dashboard {
+  width: 90%;
+  margin: 0 auto 25px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card,
+.panel,
+.map-container,
+.login-card {
+  backdrop-filter: blur(12px);
+}
+
+.card {
+  background: rgba(15,23,42,.85);
+  border: 1px solid rgba(96,165,250,.15);
+  border-radius: 20px;
+  padding: 24px;
+  transition: .3s;
+}
+
+.card:hover,
+.panel:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px rgba(59,130,246,.25);
+}
+
+.title {
+  display: block;
+  color: #94a3b8;
+}
+
+.value {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.35rem;
+  font-weight: bold;
+}
+
+.online {
+  color: #22c55e;
+}
+
+.main-grid {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.panel {
+  background: rgba(15,23,42,.85);
+  border: 1px solid rgba(96,165,250,.15);
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 20px;
+  transition: .3s;
+}
+
+.panel h2 {
+  color: #60a5fa;
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-size: .9rem;
+}
+
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  transition: .3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(59,130,246,.45);
+}
+
+.progress {
+  margin-top: 18px;
+  height: 22px;
+  background: #111827;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+#barra {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  transition: .3s;
+}
+
+.map-container {
+  background: rgba(15,23,42,.85);
+  border-radius: 20px;
+  padding: 10px;
+}
+
+#map {
+  width: 100%;
+  height: 820px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.toast {
+  position: fixed;
+  top: 25px;
+  right: 25px;
+  background: #22c55e;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  z-index: 9999;
+  animation: slide .4s ease;
+}
+
+@keyframes slide {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.login-card,
+.card,
+.panel,
+.map-container {
+  animation: fadeIn .7s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

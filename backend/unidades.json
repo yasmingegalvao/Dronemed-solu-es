@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Hospital João Paulo II",
+    "tipo": "Hospital",
+    "lat": -8.7612,
+    "lng": -63.891
+  },
+  {
+    "nome": "Hospital de Base",
+    "tipo": "Hospital",
+    "lat": -8.7548,
+    "lng": -63.9007
+  },
+  {
+    "nome": "UPA Leste",
+    "tipo": "UPA",
+    "lat": -8.7425,
+    "lng": -63.872
+  },
+  {
+    "nome": "UBS Belmont",
+    "tipo": "Ribeirinha",
+    "lat": -8.53,
+    "lng": -63.78
+  }
+]
